@@ -1,5 +1,5 @@
-body { font-family: system-ui, sans-serif; max-width: 520px; margin: 0 auto; padding: 24px; background: #fffaf2; color: #2b2118; }
-header { text-align: center; background: #8c2f1b; color: #fff; border-radius: 16px; padding: 20px; }
+body { font-family: system-ui, sans-serif; max-width: 520px; margin: 0 auto; padding: 24px; background: #f4faf5; color: #2b2118; }
+header { text-align: center; background: #14532d; color: #fff; border-radius: 16px; padding: 20px; }
 h1 { margin: 0; }
 .cardapio { list-style: none; padding: 0; }
 .cardapio li { display: flex; justify-content: space-between; padding: 14px 4px; border-bottom: 1px solid #e8dccb; font-size: 1.2rem; }
