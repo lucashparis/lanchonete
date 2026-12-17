@@ -23,7 +23,7 @@ Escolha **um comando** da lista abaixo, use neste projeto e conte para a turma o
 
 3. Crie a sua branch:
 
-       git switch -c desafio-seu-apelido
+       git checkout -b desafio-seu-apelido
 
 4. Faça uma alteração no site, usando o comando que você escolheu.
 5. Crie o arquivo `pedidos/seu-apelido.md` com o nome do comando, o que ele fez e o texto que apareceu no terminal (a sua evidência).
