@@ -18,8 +18,8 @@ Escolha **um comando** da lista abaixo, use neste projeto e conte para a turma o
 1. Faça um **fork** deste repositório.
 2. Clone a sua cópia e entre na pasta:
 
-       git clone https://github.com/SEU-USUARIO/lanchonete-git.git
-       cd lanchonete-git
+       git clone https://github.com/SEU-USUARIO/lanchonete.git
+       cd lanchonete
 
 3. Crie a sua branch:
 
