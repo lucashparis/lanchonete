@@ -61,3 +61,7 @@ Escolha um comando da lista, pesquise o que ele faz e traga a explicação com u
 - Referência dos comandos do Git: https://git-scm.com/docs
 - Documentação do GitHub, em português: https://docs.github.com/pt
 - Jogo para treinar branches e merge: https://learngitbranching.js.org/?locale=pt_BR
+
+## Licença
+
+[MIT](LICENSE): pode copiar, alterar e reaproveitar este material, mantendo o aviso de licença.
